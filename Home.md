@@ -3,7 +3,7 @@ To do:
 * Fix error where entering the same left and right speed breaks it
 * Multiply action space
 * Create a terminal condition
-* Add obstacles
+* Add obstacles -Ethan
 * Finish reward function
 * Find final measurements
 * Save Q
