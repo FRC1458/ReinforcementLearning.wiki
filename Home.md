@@ -1,5 +1,5 @@
 To do:
-* Find shooting area
+* Find shooting area -Rajarshi
 * Fix error where entering the same left and right speed breaks it
 * Multiply action space
 * Create a terminal condition
